@@ -7,7 +7,7 @@
 | **Paper 1.18.2** | 17 | `MiraFly_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Fly/releases/download/dev-1.18.2/MiraFly_1.18.2.jar) |
 | **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaFly_1.21.11-26.3.jar` | [Download modern ValkyriaFly JAR](https://github.com/FiveSOCE/Valkyria-Fly/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaFly_1.21.11-26.3.jar) |
 
-**Build status:** ValkyriaFly passed the configured modern compilation jobs and its renamed release asset was downloaded and verified in CI. In-game testing remains outstanding.
+**Build status:** Updated modern release published and verified by [CI run 47574355435](https://github.com/FiveSOCE/Valkyria-Fly/actions/runs/47574355435), source `d46896c`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
