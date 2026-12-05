@@ -17,11 +17,9 @@ cosmetics:
 regions:
   blocked-worlds: []
   personal-allowed-territories:
-    - SAFEZONE
     - WILDERNESS
     - OWN
     - ALLY
-    - TRUCE
     - NEUTRAL
   faction-allowed-territories:
     - OWN
